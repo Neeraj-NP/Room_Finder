@@ -1,0 +1,1062 @@
+{
+ "delhi/colonelganj": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "delhi/daheli-sujanpur": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "delhi/major-district-road-123": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "delhi/soami-nagar-north": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/adhar-khera": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/adil-nagar": {
+  "lat": 26.912652,
+  "lng": 80.963621,
+  "query": "Adil Nagar, Lucknow, India"
+ },
+ "lucknow/ahmamau": {
+  "lat": 26.801016,
+  "lng": 81.004746,
+  "query": "Ahmamau, Lucknow, India"
+ },
+ "lucknow/aishbagh": {
+  "lat": 26.837359,
+  "lng": 80.909795,
+  "query": "Aishbagh, Lucknow, India"
+ },
+ "lucknow/alambagh": {
+  "lat": 26.81401,
+  "lng": 80.902512,
+  "query": "Alambagh, Lucknow, India"
+ },
+ "lucknow/aliganj": {
+  "lat": 26.90515,
+  "lng": 80.947991,
+  "query": "Aliganj, Lucknow, India"
+ },
+ "lucknow/amausi": {
+  "lat": 26.774287,
+  "lng": 80.841426,
+  "query": "Amausi, Lucknow, India"
+ },
+ "lucknow/aminabad": {
+  "lat": 26.8487,
+  "lng": 80.927,
+  "query": "Aminabad, Lucknow, India"
+ },
+ "lucknow/amrai-gaon": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/anora-kala": {
+  "lat": 26.901394,
+  "lng": 81.088829,
+  "query": "Anora Kalan, Lucknow, India"
+ },
+ "lucknow/arjunganj": {
+  "lat": 26.809091,
+  "lng": 80.989917,
+  "query": "Arjunganj, Lucknow, India"
+ },
+ "lucknow/asharfabad": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/ashiyana": {
+  "lat": 26.789553,
+  "lng": 80.916644,
+  "query": "Ashiyana, Lucknow, India"
+ },
+ "lucknow/aurangabad-khalsa": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/bakshi-ka-talab": {
+  "lat": 27.034943,
+  "lng": 80.921437,
+  "query": "Bakshi Ka Talab, Lucknow, India"
+ },
+ "lucknow/balaganj": {
+  "lat": 26.876081,
+  "lng": 80.879719,
+  "query": "Balaganj, Lucknow, India"
+ },
+ "lucknow/bangla-bazar": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/banthra-sikander-pur": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/baraulikhalilabad": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/baraura-hussain-bari": {
+  "lat": 26.869932,
+  "lng": 80.874494,
+  "query": "Baraura Hussain Bari, Lucknow, India"
+ },
+ "lucknow/barel": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/bhadruk": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/bharawamau": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/bhitauli": {
+  "lat": 26.936568,
+  "lng": 80.928446,
+  "query": "Bhitauli, Lucknow, India"
+ },
+ "lucknow/bijnor": {
+  "lat": 26.741631,
+  "lng": 80.904372,
+  "query": "Bijnor, Lucknow, India"
+ },
+ "lucknow/budheshwar": {
+  "lat": 26.842052,
+  "lng": 80.845425,
+  "query": "Budheshwar, Lucknow, India"
+ },
+ "lucknow/butler-colony": {
+  "lat": 26.860689,
+  "lng": 80.951962,
+  "query": "Butler Colony, Lucknow, India"
+ },
+ "lucknow/cantonment": {
+  "lat": 26.810785,
+  "lng": 80.955441,
+  "query": "Cantonment, Lucknow, India"
+ },
+ "lucknow/chand-saray": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/chandralok": {
+  "lat": 26.887735,
+  "lng": 80.945594,
+  "query": "Chandralok, Lucknow, India"
+ },
+ "lucknow/chinhat": {
+  "lat": 26.875296,
+  "lng": 81.035372,
+  "query": "Chinhat, Lucknow, India"
+ },
+ "lucknow/chowk": {
+  "lat": 26.8612,
+  "lng": 80.90561,
+  "query": "Chowk, Lucknow, India"
+ },
+ "lucknow/daliganj": {
+  "lat": 26.875342,
+  "lng": 80.927572,
+  "query": "Daliganj, Lucknow, India"
+ },
+ "lucknow/dashauli": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/daulatganj": {
+  "lat": 26.881641,
+  "lng": 80.892911,
+  "query": "Daulatganj, Lucknow, India"
+ },
+ "lucknow/dhawa": {
+  "lat": 26.907561,
+  "lng": 81.047204,
+  "query": "Dhawa, Lucknow, India"
+ },
+ "lucknow/dubagga": {
+  "lat": 26.874389,
+  "lng": 80.85591,
+  "query": "Dubagga, Lucknow, India"
+ },
+ "lucknow/ekta-nagar": {
+  "lat": 26.738725,
+  "lng": 80.946862,
+  "query": "Ekta Nagar, Lucknow, India"
+ },
+ "lucknow/eldeco-ii": {
+  "lat": 26.763984,
+  "lng": 80.939699,
+  "query": "Eldeco II, Lucknow, India"
+ },
+ "lucknow/faridipur": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/fazullaganj": {
+  "lat": 26.89859,
+  "lng": 80.923289,
+  "query": "Fazullaganj, Lucknow, India"
+ },
+ "lucknow/ganeshpur-rahmanpur": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/ghaila": {
+  "lat": 26.924168,
+  "lng": 80.885206,
+  "query": "Ghaila, Lucknow, India"
+ },
+ "lucknow/gomti-nagar": {
+  "lat": 26.861174,
+  "lng": 81.00392,
+  "query": "Gomti Nagar, Lucknow, India"
+ },
+ "lucknow/gomti-nagar-extension": {
+  "lat": 26.836457,
+  "lng": 81.008422,
+  "query": "Gomti Nagar Extension, Lucknow, India"
+ },
+ "lucknow/gosainganj": {
+  "lat": 26.765231,
+  "lng": 81.119672,
+  "query": "Gosainganj, Lucknow, India"
+ },
+ "lucknow/guramba": {
+  "lat": 26.937723,
+  "lng": 80.973738,
+  "query": "Guramba, Lucknow, India"
+ },
+ "lucknow/haibat-mau-mawaiya": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/hans-khera": {
+  "lat": 26.818197,
+  "lng": 80.861942,
+  "query": "Hans Khera, Lucknow, India"
+ },
+ "lucknow/harikansh-garhi": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/hasanganj": {
+  "lat": 26.860496,
+  "lng": 80.937646,
+  "query": "Hasanganj, Lucknow, India"
+ },
+ "lucknow/hazratganj": {
+  "lat": 26.847528,
+  "lng": 80.9432,
+  "query": "Hazratganj, Lucknow, India"
+ },
+ "lucknow/husainganj": {
+  "lat": 26.839561,
+  "lng": 80.934582,
+  "query": "Husainganj, Lucknow, India"
+ },
+ "lucknow/indira-nagar": {
+  "lat": 26.882318,
+  "lng": 80.990034,
+  "query": "Indira Nagar, Lucknow, India"
+ },
+ "lucknow/jankipuram": {
+  "lat": 26.921534,
+  "lng": 80.947575,
+  "query": "Jankipuram, Lucknow, India"
+ },
+ "lucknow/jankipuram-extension": {
+  "lat": 26.921534,
+  "lng": 80.947575,
+  "query": "Jankipuram, Lucknow, India"
+ },
+ "lucknow/jiamau": {
+  "lat": 26.846094,
+  "lng": 80.965018,
+  "query": "Jiamau, Lucknow, India"
+ },
+ "lucknow/juggaur": {
+  "lat": 26.873838,
+  "lng": 81.080929,
+  "query": "Juggaur, Lucknow, India"
+ },
+ "lucknow/kabir-pur": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/kalli-pashchim": {
+  "lat": 26.731094,
+  "lng": 80.949602,
+  "query": "Kalli Paschim, Lucknow, India"
+ },
+ "lucknow/kalyanpur-east": {
+  "lat": 26.903207,
+  "lng": 80.973746,
+  "query": "Kalyanpur, Lucknow, India"
+ },
+ "lucknow/kalyanpur-west": {
+  "lat": 26.903207,
+  "lng": 80.973746,
+  "query": "Kalyanpur, Lucknow, India"
+ },
+ "lucknow/kamta": {
+  "lat": 26.882709,
+  "lng": 81.012874,
+  "query": "Kamta, Lucknow, India"
+ },
+ "lucknow/kasimpur-viruha": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/kesari-nagar": {
+  "lat": 26.808528,
+  "lng": 80.878287,
+  "query": "Kesari Nagar, Lucknow, India"
+ },
+ "lucknow/khurram-nagar": {
+  "lat": 26.884326,
+  "lng": 80.971308,
+  "query": "Khurram Nagar, Lucknow, India"
+ },
+ "lucknow/kisan-path": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/krishna-nagar": {
+  "lat": 26.796646,
+  "lng": 80.888809,
+  "query": "Krishna Nagar, Lucknow, India"
+ },
+ "lucknow/kundari-rakabganj": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/kursi-road": {
+  "lat": 26.922089,
+  "lng": 80.967299,
+  "query": "Kursi Road, Lucknow, India"
+ },
+ "lucknow/lalbagh": {
+  "lat": 26.790834,
+  "lng": 80.87018,
+  "query": "Lalbagh, Lucknow, India"
+ },
+ "lucknow/lda-colony": {
+  "lat": 26.788575,
+  "lng": 80.901021,
+  "query": "LDA Colony, Lucknow, India"
+ },
+ "lucknow/lolai": {
+  "lat": 26.857413,
+  "lng": 81.061363,
+  "query": "Lolai, Lucknow, India"
+ },
+ "lucknow/lonha": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/lucknow": {
+  "lat": 26.8381,
+  "lng": 80.9346,
+  "query": "Lucknow, Lucknow, India"
+ },
+ "lucknow/madiyava": {
+  "lat": 26.918286,
+  "lng": 80.925177,
+  "query": "Madiyava, Lucknow, India"
+ },
+ "lucknow/mahanagar": {
+  "lat": 26.874453,
+  "lng": 80.958178,
+  "query": "Mahanagar, Lucknow, India"
+ },
+ "lucknow/mati": {
+  "lat": 26.714046,
+  "lng": 80.922455,
+  "query": "Mati, Lucknow, India"
+ },
+ "lucknow/matiyari": {
+  "lat": 26.886357,
+  "lng": 81.037973,
+  "query": "Matiyari, Lucknow, India"
+ },
+ "lucknow/miranpur-pinvat": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/misripur": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/mohammadpur-chauki": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/mohanlalganj": {
+  "lat": 26.672227,
+  "lng": 81.067043,
+  "query": "Mohanlalganj, Lucknow, India"
+ },
+ "lucknow/mohibullapur": {
+  "lat": 26.910203,
+  "lng": 80.93338,
+  "query": "Mohibullapur, Lucknow, India"
+ },
+ "lucknow/mubarakpur": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/munnu-khera": {
+  "lat": 26.823272,
+  "lng": 80.859142,
+  "query": "Munnu Khera, Lucknow, India"
+ },
+ "lucknow/mutkkipur": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/naubasta-kala": {
+  "lat": 26.908558,
+  "lng": 81.03403,
+  "query": "Naubasta Kala, Lucknow, India"
+ },
+ "lucknow/navi-kot-nandana": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/neel-matha": {
+  "lat": 26.784247,
+  "lng": 80.9688,
+  "query": "Neel Matha, Lucknow, India"
+ },
+ "lucknow/nijampur-malhaur": {
+  "lat": 26.853142,
+  "lng": 81.051589,
+  "query": "Nijampur Malhaur, Lucknow, India"
+ },
+ "lucknow/nilmatha": {
+  "lat": 26.788295,
+  "lng": 80.969971,
+  "query": "Nilmatha, Lucknow, India"
+ },
+ "lucknow/nirala-nagar": {
+  "lat": 26.879007,
+  "lng": 80.935708,
+  "query": "Nirala Nagar, Lucknow, India"
+ },
+ "lucknow/nizampur": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/omaxe-city": {
+  "lat": 26.757805,
+  "lng": 80.925512,
+  "query": "Omaxe City, Lucknow, India"
+ },
+ "lucknow/paikaramau": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/para": {
+  "lat": 26.831285,
+  "lng": 80.864771,
+  "query": "Para, Lucknow, India"
+ },
+ "lucknow/phool-bagh-colony": {
+  "lat": 26.918053,
+  "lng": 80.96689,
+  "query": "Phool Bagh Colony, Lucknow, India"
+ },
+ "lucknow/preeti-nagar": {
+  "lat": 26.903896,
+  "lng": 80.922447,
+  "query": "Preeti Nagar, Lucknow, India"
+ },
+ "lucknow/purseni": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/qaiserbagh": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/rabindra-palli-colony": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/raebareli": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/rahmatnagar": {
+  "lat": 26.744129,
+  "lng": 81.155223,
+  "query": "Rahmatnagar, Lucknow, India"
+ },
+ "lucknow/rajajipuram": {
+  "lat": 26.841045,
+  "lng": 80.85259,
+  "query": "Rajajipuram, Lucknow, India"
+ },
+ "lucknow/rajendra-nagar": {
+  "lat": 26.8442,
+  "lng": 80.914187,
+  "query": "Rajendra Nagar, Lucknow, India"
+ },
+ "lucknow/roberts-lines": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/saadatganj": {
+  "lat": 26.882928,
+  "lng": 80.896705,
+  "query": "Saadatganj, Lucknow, India"
+ },
+ "lucknow/sanjay-gandhi-puram": {
+  "lat": 26.869161,
+  "lng": 80.972555,
+  "query": "Sanjay Gandhi Puram, Lucknow, India"
+ },
+ "lucknow/sarai-shekh": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/sarfarazganj": {
+  "lat": 26.875948,
+  "lng": 80.873786,
+  "query": "Sarfarazganj, Lucknow, India"
+ },
+ "lucknow/sarojini-nagar": {
+  "lat": 26.742328,
+  "lng": 80.861246,
+  "query": "Sarojini Nagar, Lucknow, India"
+ },
+ "lucknow/sector-a": {
+  "lat": 26.911299,
+  "lng": 80.944096,
+  "query": "Sector A, Lucknow, India"
+ },
+ "lucknow/sector-b-ansal-api": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/semra": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/sevai": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/sharda-nagar": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/south-city": {
+  "lat": 26.771146,
+  "lng": 80.943079,
+  "query": "South City, Lucknow, India"
+ },
+ "lucknow/sultanpur-road": {
+  "lat": 26.773956,
+  "lng": 81.076908,
+  "query": "Sultanpur Road, Lucknow, India"
+ },
+ "lucknow/sushant-golf-city": {
+  "lat": 26.789539,
+  "lng": 81.003531,
+  "query": "Sushant Golf City, Lucknow, India"
+ },
+ "lucknow/tanda-khulasa": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/telibagh": {
+  "lat": 26.780667,
+  "lng": 80.94398,
+  "query": "Telibagh, Lucknow, India"
+ },
+ "lucknow/tiwaripur": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/transport-nagar": {
+  "lat": 26.777877,
+  "lng": 80.882651,
+  "query": "Transport Nagar, Lucknow, India"
+ },
+ "lucknow/triveni-nagar": {
+  "lat": 26.887095,
+  "lng": 80.926428,
+  "query": "Triveni Nagar, Lucknow, India"
+ },
+ "lucknow/uattardhona": {
+  "lat": 26.888076,
+  "lng": 81.063523,
+  "query": "Uttardhauna, Lucknow, India"
+ },
+ "lucknow/vasant-kunj": {
+  "lat": 26.883463,
+  "lng": 80.863578,
+  "query": "Vasant Kunj, Lucknow, India"
+ },
+ "lucknow/vikas-nagar": {
+  "lat": 26.894244,
+  "lng": 80.964068,
+  "query": "Vikas Nagar, Lucknow, India"
+ },
+ "lucknow/vrindavan-yojana": {
+  "lat": null,
+  "lng": null,
+  "query": null
+ },
+ "lucknow/wazirganj": {
+  "lat": 26.853585,
+  "lng": 80.918861,
+  "query": "Wazirganj, Lucknow, India"
+ },
+ "lucknow/yahiyaganj": {
+  "lat": 26.85613,
+  "lng": 80.912508,
+  "query": "Yahiyaganj, Lucknow, India"
+ },
+ "noida/phase-2": {
+  "lat": 28.615515,
+  "lng": 77.366603,
+  "query": "Phase 2, Noida, India"
+ },
+ "noida/sector-1": {
+  "lat": 28.590229,
+  "lng": 77.312458,
+  "query": "Sector 1, Noida, India"
+ },
+ "noida/sector-100": {
+  "lat": 28.542287,
+  "lng": 77.365096,
+  "query": "Sector 100, Noida, India"
+ },
+ "noida/sector-104": {
+  "lat": 28.615865,
+  "lng": 77.378539,
+  "query": "Sector 104, Noida, India"
+ },
+ "noida/sector-105": {
+  "lat": 28.53157,
+  "lng": 77.369177,
+  "query": "Sector 105, Noida, India"
+ },
+ "noida/sector-107": {
+  "lat": 28.545932,
+  "lng": 77.376561,
+  "query": "Sector 107, Noida, India"
+ },
+ "noida/sector-108": {
+  "lat": 28.526607,
+  "lng": 77.376794,
+  "query": "Sector 108, Noida, India"
+ },
+ "noida/sector-110": {
+  "lat": 28.471464,
+  "lng": 77.530124,
+  "query": "Sector 110, Noida, India"
+ },
+ "noida/sector-112": {
+  "lat": 28.62762,
+  "lng": 77.381869,
+  "query": "Sector 112, Noida, India"
+ },
+ "noida/sector-116": {
+  "lat": 28.470874,
+  "lng": 77.531057,
+  "query": "Sector 116, Noida, India"
+ },
+ "noida/sector-117": {
+  "lat": 28.47082,
+  "lng": 77.531096,
+  "query": "Sector 117, Noida, India"
+ },
+ "noida/sector-118": {
+  "lat": 28.470767,
+  "lng": 77.531136,
+  "query": "Sector 118, Noida, India"
+ },
+ "noida/sector-119": {
+  "lat": 28.470714,
+  "lng": 77.531176,
+  "query": "Sector 119, Noida, India"
+ },
+ "noida/sector-120": {
+  "lat": 28.586231,
+  "lng": 77.396593,
+  "query": "Sector 120, Noida, India"
+ },
+ "noida/sector-121": {
+  "lat": 28.471143,
+  "lng": 77.531261,
+  "query": "Sector 121, Noida, India"
+ },
+ "noida/sector-122": {
+  "lat": 28.592906,
+  "lng": 77.397566,
+  "query": "Sector 122, Noida, India"
+ },
+ "noida/sector-128": {
+  "lat": 28.471117,
+  "lng": 77.531612,
+  "query": "Sector 128, Noida, India"
+ },
+ "noida/sector-129": {
+  "lat": 28.471352,
+  "lng": 77.531625,
+  "query": "Sector 129, Noida, India"
+ },
+ "noida/sector-131": {
+  "lat": 28.471246,
+  "lng": 77.531704,
+  "query": "Sector 131, Noida, India"
+ },
+ "noida/sector-133": {
+  "lat": 28.50516,
+  "lng": 77.371456,
+  "query": "Sector 133, Noida, India"
+ },
+ "noida/sector-134": {
+  "lat": 28.47143,
+  "lng": 77.531892,
+  "query": "Sector 134, Noida, India"
+ },
+ "noida/sector-135": {
+  "lat": 28.498005,
+  "lng": 77.400033,
+  "query": "Sector 135, Noida, India"
+ },
+ "noida/sector-137": {
+  "lat": 28.508788,
+  "lng": 77.410439,
+  "query": "Sector 137, Noida, India"
+ },
+ "noida/sector-143": {
+  "lat": 28.502663,
+  "lng": 77.426256,
+  "query": "Sector 143, Noida, India"
+ },
+ "noida/sector-143b": {
+  "lat": 28.496506,
+  "lng": 77.423383,
+  "query": "Sector 143B, Noida, India"
+ },
+ "noida/sector-144": {
+  "lat": 28.5887,
+  "lng": 77.331875,
+  "query": "Sector 144, Noida, India"
+ },
+ "noida/sector-149": {
+  "lat": 28.61511,
+  "lng": 77.377711,
+  "query": "Sector 149, Noida, India"
+ },
+ "noida/sector-150": {
+  "lat": 28.57054,
+  "lng": 77.322893,
+  "query": "Sector 150, Noida, India"
+ },
+ "noida/sector-151": {
+  "lat": 28.57054,
+  "lng": 77.322893,
+  "query": "Sector 151, Noida, India"
+ },
+ "noida/sector-15a": {
+  "lat": 28.577997,
+  "lng": 77.308509,
+  "query": "Sector 15A, Noida, India"
+ },
+ "noida/sector-167": {
+  "lat": 28.57054,
+  "lng": 77.322893,
+  "query": "Sector 167, Noida, India"
+ },
+ "noida/sector-168": {
+  "lat": 28.570633,
+  "lng": 77.327215,
+  "query": "Sector 168, Noida, India"
+ },
+ "noida/sector-19": {
+  "lat": 28.578397,
+  "lng": 77.324769,
+  "query": "Sector 19, Noida, India"
+ },
+ "noida/sector-23": {
+  "lat": 28.592354,
+  "lng": 77.353813,
+  "query": "Sector 23, Noida, India"
+ },
+ "noida/sector-25": {
+  "lat": 28.583008,
+  "lng": 77.339819,
+  "query": "Sector 25, Noida, India"
+ },
+ "noida/sector-26": {
+  "lat": 28.579466,
+  "lng": 77.335122,
+  "query": "Sector 26, Noida, India"
+ },
+ "noida/sector-27": {
+  "lat": 28.574677,
+  "lng": 77.328728,
+  "query": "Sector 27, Noida, India"
+ },
+ "noida/sector-28": {
+  "lat": 28.571608,
+  "lng": 77.331828,
+  "query": "Sector 28, Noida, India"
+ },
+ "noida/sector-29": {
+  "lat": 28.570832,
+  "lng": 77.335821,
+  "query": "Sector 29, Noida, India"
+ },
+ "noida/sector-30": {
+  "lat": 28.573302,
+  "lng": 77.339173,
+  "query": "Sector 30, Noida, India"
+ },
+ "noida/sector-31": {
+  "lat": 28.577205,
+  "lng": 77.343704,
+  "query": "Sector 31, Noida, India"
+ },
+ "noida/sector-32": {
+  "lat": 28.579608,
+  "lng": 77.350242,
+  "query": "Sector 32, Noida, India"
+ },
+ "noida/sector-34": {
+  "lat": 28.583724,
+  "lng": 77.360467,
+  "query": "Sector 34, Noida, India"
+ },
+ "noida/sector-36": {
+  "lat": 28.571908,
+  "lng": 77.348532,
+  "query": "Sector 36, Noida, India"
+ },
+ "noida/sector-37": {
+  "lat": 28.469886,
+  "lng": 77.531792,
+  "query": "Sector 37, Noida, India"
+ },
+ "noida/sector-39": {
+  "lat": 28.568622,
+  "lng": 77.35211,
+  "query": "Sector 39, Noida, India"
+ },
+ "noida/sector-40": {
+  "lat": 28.567024,
+  "lng": 77.356104,
+  "query": "Sector 40, Noida, India"
+ },
+ "noida/sector-41": {
+  "lat": 28.566224,
+  "lng": 77.361746,
+  "query": "Sector 41, Noida, India"
+ },
+ "noida/sector-42": {
+  "lat": 28.558093,
+  "lng": 77.361178,
+  "query": "Sector 42, Noida, India"
+ },
+ "noida/sector-43": {
+  "lat": 28.557595,
+  "lng": 77.351679,
+  "query": "Sector 43, Noida, India"
+ },
+ "noida/sector-44": {
+  "lat": 28.553184,
+  "lng": 77.338172,
+  "query": "Sector 44, Noida, India"
+ },
+ "noida/sector-45": {
+  "lat": 28.550602,
+  "lng": 77.350513,
+  "query": "Sector 45, Noida, India"
+ },
+ "noida/sector-46": {
+  "lat": 28.552163,
+  "lng": 77.360606,
+  "query": "Sector 46, Noida, India"
+ },
+ "noida/sector-47": {
+  "lat": 28.549828,
+  "lng": 77.37007,
+  "query": "Sector 47, Noida, India"
+ },
+ "noida/sector-48": {
+  "lat": 28.55671,
+  "lng": 77.368745,
+  "query": "Sector 48, Noida, India"
+ },
+ "noida/sector-49": {
+  "lat": 28.564016,
+  "lng": 77.367191,
+  "query": "Sector 49, Noida, India"
+ },
+ "noida/sector-50": {
+  "lat": 28.571155,
+  "lng": 77.367486,
+  "query": "Sector 50, Noida, India"
+ },
+ "noida/sector-51": {
+  "lat": 28.582154,
+  "lng": 77.371457,
+  "query": "Sector 51, Noida, India"
+ },
+ "noida/sector-52": {
+  "lat": 28.58852,
+  "lng": 77.368906,
+  "query": "Sector 52, Noida, India"
+ },
+ "noida/sector-61": {
+  "lat": 28.596458,
+  "lng": 77.367564,
+  "query": "Sector 61, Noida, India"
+ },
+ "noida/sector-63": {
+  "lat": 28.612075,
+  "lng": 77.377812,
+  "query": "Sector 63, Noida, India"
+ },
+ "noida/sector-70": {
+  "lat": 28.597661,
+  "lng": 77.384261,
+  "query": "Sector 70, Noida, India"
+ },
+ "noida/sector-71": {
+  "lat": 28.594237,
+  "lng": 77.376138,
+  "query": "Sector 71, Noida, India"
+ },
+ "noida/sector-72": {
+  "lat": 28.611486,
+  "lng": 77.377782,
+  "query": "Sector 72, Noida, India"
+ },
+ "noida/sector-74": {
+  "lat": 28.471659,
+  "lng": 77.531281,
+  "query": "Sector 74, Noida, India"
+ },
+ "noida/sector-75": {
+  "lat": 28.471693,
+  "lng": 77.531341,
+  "query": "Sector 75, Noida, India"
+ },
+ "noida/sector-76": {
+  "lat": 28.565331,
+  "lng": 77.379658,
+  "query": "Sector 76, Noida, India"
+ },
+ "noida/sector-77": {
+  "lat": 28.471199,
+  "lng": 77.53076,
+  "query": "Sector 77, Noida, India"
+ },
+ "noida/sector-78": {
+  "lat": 28.471234,
+  "lng": 77.530821,
+  "query": "Sector 78, Noida, India"
+ },
+ "noida/sector-79": {
+  "lat": 28.471269,
+  "lng": 77.530881,
+  "query": "Sector 79, Noida, India"
+ },
+ "noida/sector-83": {
+  "lat": 28.524456,
+  "lng": 77.397967,
+  "query": "Sector 83, Noida, India"
+ },
+ "noida/sector-92": {
+  "lat": 28.517969,
+  "lng": 77.395051,
+  "query": "Sector 92, Noida, India"
+ },
+ "noida/sector-93": {
+  "lat": 28.522951,
+  "lng": 77.386116,
+  "query": "Sector 93, Noida, India"
+ },
+ "noida/sector-93a": {
+  "lat": 28.518049,
+  "lng": 77.384308,
+  "query": "Sector 93A, Noida, India"
+ },
+ "noida/sector-93b": {
+  "lat": 28.512613,
+  "lng": 77.390048,
+  "query": "Sector 93B, Noida, India"
+ },
+ "noida/sector-94": {
+  "lat": 28.551017,
+  "lng": 77.323759,
+  "query": "Sector 94, Noida, India"
+ },
+ "noida/sector-99": {
+  "lat": 28.543459,
+  "lng": 77.358924,
+  "query": "Sector 99, Noida, India"
+ }
+}
